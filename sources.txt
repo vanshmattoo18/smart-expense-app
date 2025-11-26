@@ -1,0 +1,17 @@
+src/main/java/com/expenseapp/models/ShoppingExpense.java
+src/main/java/com/expenseapp/models/Expense.java
+src/main/java/com/expenseapp/models/UtilityExpense.java
+src/main/java/com/expenseapp/models/FoodExpense.java
+src/main/java/com/expenseapp/models/OtherExpense.java
+src/main/java/com/expenseapp/models/TravelExpense.java
+src/main/java/com/expenseapp/exceptions/InvalidDescriptionException.java
+src/main/java/com/expenseapp/exceptions/InvalidAmountException.java
+src/main/java/com/expenseapp/AppLauncher.java
+src/main/java/com/expenseapp/gui/SummaryFrame.java
+src/main/java/com/expenseapp/gui/MainFrame.java
+src/main/java/com/expenseapp/gui/ViewExpensesFrame.java
+src/main/java/com/expenseapp/gui/AddExpenseFrame.java
+src/main/java/com/expenseapp/services/CategoryDetector.java
+src/main/java/com/expenseapp/services/FileService.java
+src/main/java/com/expenseapp/services/ExpenseService.java
+src/main/java/com/expenseapp/interfaces/Categorizable.java
